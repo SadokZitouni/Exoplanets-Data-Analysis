@@ -42,19 +42,4 @@ Les catalogues d'exoplanètes recensent les planètes que nous avons **détecté
 
 ---
 
-## Contenu du dépôt
 
-```text
-Exoplanets-Data-Analysis/
-├── README.md                             # Présentation du projet et guide de reproduction
-├── Poster.pdf                            # Poster scientifique A0 final (compilé en LaTeX)
-├── scrap.R                               # Scraping complet de l'Open Exoplanet Catalogue (rvest)
-├── data.csv                              # Jeu de données extrait (instantané d'octobre 2023)
-├── analysis.R                            # Nettoyage, indicateurs, tests statistiques et régressions
-├── figures.R                             # Génération des 5 visualisations ggplot2 (300 DPI)
-└── figures/
-    ├── fig1_history_final.png            # Vagues de découvertes par année et méthode
-    ├── fig2_parameter_space_final.png    # Espace période–rayon (échelle log–log)
-    ├── fig3_radius_by_method_final.png   # Distribution des rayons par méthode
-    ├── fig4_missingness_final.png        # Complétude rayon vs masse selon la méthode
-    └── fig5_regression_final.png         # Tendance agrégée vs tendances intra-méthode
